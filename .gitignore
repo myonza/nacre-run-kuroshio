@@ -1,0 +1,26 @@
+# Local Chromium profile and generated QA captures
+.checks/chrome-profile/
+.checks/*.jpg
+
+# Official session evidence is kept in its separate archive
+/transcripts/
+*.tar.gz
+
+# Credentials and local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local build/test outputs
+/output/
+/dist/
+/coverage/
+/node_modules/
+
+# OS metadata
+.DS_Store
+Thumbs.db
