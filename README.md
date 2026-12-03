@@ -1,5 +1,9 @@
 # NACRE RUN — Kuroshio Night GP
 
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/myonza/nacre-run-kuroshio/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/myonza/nacre-run-kuroshio/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
 An original offline desktop-browser racing game built for the Make.fun racing-game bounty. **NACRE RUN** races through the midnight tidal waterways of **Kuroshio Causeway**. All artwork is drawn with Canvas 2D and all audio is synthesized locally with Web Audio. There are no external assets, dependencies, or network requests.
 
 ## Play
